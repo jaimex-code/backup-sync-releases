@@ -1,30 +1,36 @@
-# Backup-Sync (Repositório Oficial - Arch Linux)
+# Backup-Sync (Official Repository - Arch Linux)
 
-Este é o repositório oficial de distribuição de binários do **Backup-Sync** para usuários do Arch Linux e derivados.
+This is the official binary distribution repository for **Backup-Sync** for Arch Linux and derivative users.
 
-**Nota:** Este repositório contém apenas os pacotes pré-compilados (`.pkg.tar.zst`). O código-fonte deste aplicativo é proprietário e de código fechado.
+**Note:** This repository contains only pre-compiled packages (`.pkg.tar.zst`). The source code of this application is proprietary and closed-source.
 
-## O que é o Backup-Sync?
-Uma ferramenta robusta de backup e sincronização que conta com verificação de integridade (proteção contra bitrot), gestão inteligente de lixeira e interface gráfica amigável.
+## What is Backup-Sync?
+A robust backup and synchronization tool featuring integrity verification (protection against bitrot), intelligent trash management, and a user-friendly graphical interface.
 
-## Instalação
+## Installation
 
-1. Edite o arquivo `pacman.conf` (como root):
+1. Edit the `pacman.conf` file (as root):
 
+    ```bash
     sudo nano /etc/pacman.conf
+    ```
 
-2. Adicione as seguintes linhas ao final do arquivo:
+2. Add the following lines to the end of the file:
 
+    ```ini
     [backup-sync]
     SigLevel = Optional TrustAll
     Server = https://jaimex-code.github.io/backup-sync-releases/
+    ```
 
-3. Atualize a lista de pacotes e instale o aplicativo:
+3. Update the package list and install the application:
 
+    ```bash
     sudo pacman -Syu
     sudo pacman -S backup-sync
+    ```
 
-## Atualizações
-Para atualizar o aplicativo no futuro, basta rodar o comando padrão de atualização do sistema:
+## Updates
+To update the application in the future, simply run the standard system update command:
 
     sudo pacman -Syu
